@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Outcome__c</fullName>
+    <description>applied: status updated. stale: older than the last applied event. ignored: signed correctly but unusable (see Message).</description>
+    <externalId>false</externalId>
+    <label>Outcome</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>applied</fullName>
+                <default>false</default>
+                <label>applied</label>
+            </value>
+            <value>
+                <fullName>stale</fullName>
+                <default>false</default>
+                <label>stale</label>
+            </value>
+            <value>
+                <fullName>ignored</fullName>
+                <default>false</default>
+                <label>ignored</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

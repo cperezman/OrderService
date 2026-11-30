@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Event_Id__c</fullName>
+    <caseSensitive>true</caseSensitive>
+    <description>event.id from the payload. Unique per event and repeated unchanged on redelivery.</description>
+    <externalId>true</externalId>
+    <label>Event Id</label>
+    <length>255</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>true</unique>
+</CustomField>

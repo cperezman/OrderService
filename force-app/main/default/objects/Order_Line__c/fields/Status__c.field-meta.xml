@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Status__c</fullName>
+    <description>Line status in the Orders system. Values assumed to match the order status values.</description>
+    <externalId>false</externalId>
+    <label>Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>created</fullName>
+                <default>false</default>
+                <label>created</label>
+            </value>
+            <value>
+                <fullName>inProgress</fullName>
+                <default>false</default>
+                <label>inProgress</label>
+            </value>
+            <value>
+                <fullName>waitingForParticipant</fullName>
+                <default>false</default>
+                <label>waitingForParticipant</label>
+            </value>
+            <value>
+                <fullName>sent</fullName>
+                <default>false</default>
+                <label>sent</label>
+            </value>
+            <value>
+                <fullName>cleared</fullName>
+                <default>false</default>
+                <label>cleared</label>
+            </value>
+            <value>
+                <fullName>returned</fullName>
+                <default>false</default>
+                <label>returned</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

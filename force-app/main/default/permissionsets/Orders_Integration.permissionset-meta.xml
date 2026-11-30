@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <classAccesses>
+        <apexClass>OrdersEventResource</apexClass>
+        <enabled>true</enabled>
+    </classAccesses>
+    <description>For the user that Orders authenticates as (and that runs the sync job): access to the event endpoint and to the Orders API credential.</description>
+    <externalCredentialPrincipalAccesses>
+        <enabled>true</enabled>
+        <externalCredentialPrincipal>Orders_API-Orders_Token</externalCredentialPrincipal>
+    </externalCredentialPrincipalAccesses>
+    <hasActivationRequired>false</hasActivationRequired>
+    <label>Orders Integration</label>
+</PermissionSet>

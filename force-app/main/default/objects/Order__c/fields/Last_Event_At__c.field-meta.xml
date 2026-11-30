@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Last_Event_At__c</fullName>
+    <description>occurredAt of the last applied Orders event. Events that occurred at or before this time are ignored as out of order.</description>
+    <externalId>false</externalId>
+    <label>Last Event At</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>DateTime</type>
+</CustomField>
